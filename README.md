@@ -247,14 +247,14 @@ docker compose run --rm web python manage.py makemigrations --check --dry-run
 docker compose run --rm web python manage.py test
 ```
 
-Resultados esperados (verificados em 2026-10-17, Docker Compose + PostgreSQL):
+Resultados esperados (verificados em 2026-12-07, PostgreSQL + Python 3.14):
 
 | Comando | Resultado esperado |
 |---|---|
 | `docker compose up --build -d` | `db`, `web` e `ai-worker` sobem; `db` reporta `healthy` antes de `web`/`ai-worker` iniciarem. |
 | `check` | `System check identified no issues (0 silenced).` |
 | `makemigrations --check --dry-run` | `No changes detected` (nenhuma migração pendente). |
-| `test` | `Ran 290 tests ... OK` (suíte completa contra PostgreSQL, sem acesso a provedores externos de IA). |
+| `test` | `Ran 304 tests ... OK` (suíte completa contra PostgreSQL, sem acesso a provedores externos de IA). |
 
 A suíte cobre regressões entre aplicações (segurança, integridade, estados, métricas e falhas de
 IA) em `tests/`, além dos testes por aplicação em `apps/*/tests/`.
