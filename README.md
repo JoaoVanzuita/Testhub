@@ -298,3 +298,7 @@ Dockerfile         # imagem da aplicação (Python base fixada, usuário não-ro
 compose.yaml       # serviços db, web e ai-worker, volume nomeado e healthcheck
 requirements.txt   # dependências fixadas
 ```
+
+## Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [`LICENSE`](LICENSE) para os termos completos.
